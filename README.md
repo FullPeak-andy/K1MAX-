@@ -99,7 +99,7 @@ cp /usr/data/printer_data/config/printer.cfg \
 **2. 下载修复版覆盖**
 ```bash
 curl -L -o /usr/data/printer_data/config/printer.cfg \
-  https://raw.githubusercontent.com/FullPeak-andy/k1-max-config-fix/main/printer.cfg
+  https://raw.githubusercontent.com/FullPeak-andy/K1MAX-/main/printer.cfg
 ```
 
 **3. 部署前自检（重要！）**
